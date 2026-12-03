@@ -11,6 +11,7 @@
   <a href="https://github.com/MatheusL3"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitHub"></a>
   <a href="https://www.instagram.com/matheus.l3"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:m.sosinformatica@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://gradualmetronome.com"><img src="https://img.shields.io/badge/-Gradual_Metronome-FF6B35?style=for-the-badge&logo=musicbrainz&logoColor=white" alt="Gradual Metronome"></a>
 </p>
 
 ---
@@ -23,6 +24,7 @@ Há mais de 15 anos transformo ideias em produtos digitais. Junto **código, mar
 - 📈 Gestor de tráfego pago em **Meta Ads** (Facebook e Instagram) e **Google Ads**
 - 🤖 Criador de agentes e automações com **IA (Claude / Anthropic)** para gestão de campanhas e operação de negócios
 - 💬 Integrações com **WhatsApp** para alertas, relatórios e atendimento
+- 🎵 Criador do **[Gradual Metronome](https://gradualmetronome.com)**, metrônomo online gratuito para músicos, em 5 idiomas
 - 🔌 Hardware e IoT com **Arduino**
 - 🚀 Do protótipo ao deploy: código, banco, VPS Linux e domínio no ar
 
@@ -109,11 +111,22 @@ Há mais de 15 anos transformo ideias em produtos digitais. Junto **código, mar
 | 💬 **WhatsApp** | Bots, alertas e relatórios enviados direto no WhatsApp do cliente ou do gestor |
 | 💳 **SaaS e pagamentos** | Planos, assinaturas e checkout com Stripe |
 | 🗺️ **Sistemas de gestão** | CRM, vendas, estoque, produção, financeiro e mapa de clientes com geolocalização |
+| 🎧 **Áudio no navegador** | Apps web de música: metrônomo, detecção de BPM e tom, afinador pelo microfone, PWA offline |
 | 🔌 **IoT** | Projetos com Arduino integrados a sistemas web |
 
 ---
 
 ## 🌟 Projetos em destaque
+
+### 🎵 Gradual Metronome · [gradualmetronome.com](https://gradualmetronome.com)
+Metrônomo online gratuito que aumenta o BPM sozinho enquanto o músico estuda. Você define o andamento inicial, o alvo e os degraus, e os olhos ficam no instrumento. Sem cadastro, sem download e em 5 idiomas (português, inglês, espanhol, alemão e francês).
+- **Aumento gradativo de BPM**, timer de parada, tap tempo, compassos de 2 a 7, subdivisões (colcheia, tercina e semicolcheia) e acento no tempo forte
+- **SYNC:** ouve a música que está tocando, descobre o BPM e coloca o click junto, no tempo certo
+- **Descobre tom, BPM e compasso** a partir de uma gravação curta da música
+- **Afinador online** pelo microfone, para violão, guitarra e baixo
+- **Modos:** visual (tela cheia piscando no tempo), bateria (bumbo, caixa e chimbal), corrida (cadência em passos por minuto) e Setlist para tocar ao vivo
+- **PWA:** instala como app no celular, funciona offline e mantém a tela acesa durante o estudo (Wake Lock)
+- **SEO e conteúdo:** páginas por andamento, blog de dicas de estudo e FAQ
 
 ### 🎯 Vision Cockpit
 Plataforma SaaS para agências e gestores acompanharem estratégias digitais e campanhas dos clientes em um só lugar.
